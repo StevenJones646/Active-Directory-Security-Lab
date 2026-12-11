@@ -169,13 +169,7 @@ No. This was an isolated educational lab in VirtualBox.
 - [ ] Create a public or instructor-accessible GitHub repository.
 - [ ] Upload all project files and confirm the README appears on the repository home page.
 - [ ] Submit the GitHub repository URL to the instructor.
-
-## Demo
-
-A demo recording or short walkthrough is optional but recommended by the project rubric. Add a link here if you record one:
-
-`[Add demo video link]`
-
-## Project context
+      
+Project context
 
 This project was completed as an educational Active Directory security lab. All scanning, enumeration, and testing were performed against the user's own virtual machines in an isolated host-only environment. The purpose was learning and defensive security review.
